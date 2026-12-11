@@ -1,0 +1,42 @@
+@import url('https://fonts.googleapis.com/css2?family=Faculty+Glyphic&display=swap');
+
+body {
+    background: #c79e9d;
+    color: #1e1e1e;
+    width: 90%;
+    margin: 5% auto;
+    text-align: center;
+    font-family: "Faculty Glyphic", serif;
+}
+
+h1 {
+    margin-bottom: 50px;
+}
+
+button {
+    display: block;
+    margin: 20px auto;
+    background: #1e1e1e;
+    color: #c79e9d;
+    border: 2px solid #875050;
+    border-radius: 15px;
+    font-size: 14pt;
+    padding: 10px;
+    box-shadow: 0px 0px 8px 1px rgba(75,75,75,0.5);
+    font-family: "Faculty Glyphic", serif;
+}
+
+button:hover {
+    background: #383535;
+}
+
+button:active {
+    box-shadow: 0px 0px 0px 1px rgba(155,75,75,0.8);
+}
+
+#result {
+    background: #eddada;
+    width: fit-content;
+    padding: 5px;
+    margin: 0 auto;
+}
